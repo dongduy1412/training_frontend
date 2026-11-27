@@ -1,0 +1,262 @@
+.game {
+  position: relative;
+  width: 100%;
+  max-width: 424px;
+  aspect-ratio: 858 / 1832;
+  margin: 0 auto;
+  background-image: url('/images/game-background.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.board {
+  position: absolute;
+  top: 37.5%;
+  left: 5.5%;
+  width: 89%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.card {
+  position: relative;
+  perspective: 800px;
+  padding: 0;
+  aspect-ratio: 182/200;
+  background: transparent;
+  color: #591b16;
+  border: none;
+  cursor: pointer;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.moves {
+  position: absolute;
+  top: 19.5%;
+  right: 20%;
+  margin: 0;
+  color: white;
+  font-size: 10px;
+}
+
+.moves strong {
+  color: #ffcf45;
+  font-size: 18px;
+}
+
+.moves span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.game-info {
+  position: absolute;
+  top: 83.5%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #b83b0c;
+  font-weight: bold;
+}
+
+.game-info p {
+  margin: 4px 0;
+}
+
+.progress {
+  position: absolute;
+  top: 23%;
+  left: 23%;
+  width: 57%;
+  height: 12px;
+  background-color: white;
+  border: 2px solid #b83b0c;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 100%;
+  height: 100%;
+  background-color: #ffc928;
+  transition: width 0.3s;
+}
+
+.game-info .level {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.game-info .score {
+  display: inline-block;
+  margin: 0;
+  padding: 8px 16px;
+  background-color: #d9360b;
+  color: white;
+  border: 2px solid #f6b844;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.restart-button {
+  background-color: #d9360b;
+  color: white;
+  border: 2px solid #f6b844;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.restart-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.card-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.35s;
+}
+
+.card.is-open .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+}
+
+.card-front {
+  transform: rotateY(180deg);
+}
+
+.card:focus-visible {
+  outline: 3px solid #ffc928;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-inner {
+    transition: none;
+  }
+}
+
+.result-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.65);
+}
+
+.result-panel {
+  width: 85%;
+  padding: 24px 16px;
+  border: 3px solid #f6b844;
+  border-radius: 16px;
+  background-color: #fff5df;
+  color: #591b16;
+  text-align: center;
+}
+
+.result-panel h2 {
+  margin: 0 0 16px;
+}
+
+.result-panel p {
+  margin: 8px 0;
+}
+
+.result-panel .restart-button {
+  margin-top: 16px;
+}
+
+.level-badge {
+  position: absolute;
+  top: 56%;
+  left: 50%;
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background-color: #d9360b;
+  border: 3px solid #f6b844;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.level-badge span {
+  transform: rotate(-45deg);
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.corner-button {
+  position: absolute;
+  top: 1.5%;
+  width: 9%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 6;
+}
+
+.close-button {
+  left: 3%;
+}
+
+.sound-button {
+  right: 3%;
+}
+
+.corner-button img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.corner-button:focus-visible {
+  outline: 2px solid #ffc928;
+  outline-offset: 2px;
+}
+
+.game-clock {
+  position: absolute;
+  top: 21%;
+  left: 18%;
+  width: 10%;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.card:disabled {
+  cursor: default;
+}
+
+.corner-button:disabled {
+  cursor: default;
+}
+
+.result-panel h2:focus {
+  outline: none;
+}

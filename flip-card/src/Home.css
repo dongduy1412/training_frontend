@@ -1,0 +1,69 @@
+.home {
+    background-image: url('/images/home-background.png');
+}
+
+.home-info {
+    position: absolute;
+    top: 36%;
+    left: 10%;
+    width: 80%;
+    text-align: center;
+    color: #8d310d;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.home-info h2 {
+    margin: 0 0 16px;
+    color: white;
+    font-size: 16px;
+}
+
+.home-info p {
+    margin: 5px 0;
+}
+
+.home-actions {
+    position: absolute;
+    top: 54%;
+    left: 5%;
+    width: 90%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.home-button {
+    padding: 12px 4px;
+    border: 2px solid #ffe5a0;
+    border-radius: 12px;
+    background-color: #ffbd47;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.home-play {
+    background-color: #e53c09;
+    cursor: pointer;
+}
+
+.home-links {
+    position: absolute;
+    top: 63%;
+    left: 5%;
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.home-links button {
+    padding: 8px 2px;
+    border: 1px solid #ffd89b;
+    border-radius: 16px;
+    background-color: #ffe1a3;
+    color: #b83b0c;
+    font-size: 11px;
+    font-weight: bold;
+}
