@@ -1,6 +1,5 @@
 .game {
   position: relative;
-  width: min(100%, 424px, calc((100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 858 / 1832));
   width: min(100%, 424px, calc((100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 858 / 1832));
   aspect-ratio: 858 / 1832;
   margin: 0 auto;
