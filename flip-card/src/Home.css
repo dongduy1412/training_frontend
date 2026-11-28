@@ -9,18 +9,18 @@
     width: 80%;
     text-align: center;
     color: #8d310d;
-    font-size: 13px;
+    font-size: 3.066cqw;
     font-weight: bold;
 }
 
 .home-info h2 {
-    margin: 0 0 16px;
+    margin: 0 0 3.774cqw;
     color: white;
-    font-size: 16px;
+    font-size: 3.774cqw;
 }
 
 .home-info p {
-    margin: 5px 0;
+    margin: 1.179cqw 0;
 }
 
 .home-actions {
@@ -30,17 +30,19 @@
     width: 90%;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 8px;
+    gap: 1.887cqw;
 }
 
 .home-button {
-    padding: 12px 4px;
-    border: 2px solid #ffe5a0;
-    border-radius: 12px;
+    padding: 2.83cqw 0.943cqw;
+    border: 0.472cqw solid #ffe5a0;
+    border-radius: 2.83cqw;
     background-color: #ffbd47;
     color: white;
-    font-size: 16px;
+    font-size: 3.774cqw;
     font-weight: bold;
+    white-space: nowrap;
+    min-width: 0;
 }
 
 .home-play {
@@ -55,15 +57,17 @@
     width: 90%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 5px;
+    gap: 1.179cqw;
 }
 
 .home-links button {
-    padding: 8px 2px;
-    border: 1px solid #ffd89b;
-    border-radius: 16px;
+    padding: 1.887cqw 0.472cqw;
+    border: 0.236cqw solid #ffd89b;
+    border-radius: 3.774cqw;
     background-color: #ffe1a3;
     color: #b83b0c;
-    font-size: 11px;
+    font-size: 2.594cqw;
     font-weight: bold;
+    white-space: nowrap;
+    min-width: 0;
 }

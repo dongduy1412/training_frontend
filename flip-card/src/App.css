@@ -1,9 +1,10 @@
 .game {
   position: relative;
-  width: 100%;
-  max-width: 424px;
+  width: min(100%, 424px, calc((100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 858 / 1832));
+  width: min(100%, 424px, calc((100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 858 / 1832));
   aspect-ratio: 858 / 1832;
   margin: 0 auto;
+  container-type: inline-size;
   background-image: url('/images/game-background.png');
   background-size: 100% 100%;
   background-repeat: no-repeat;
@@ -16,7 +17,7 @@
   width: 89%;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
+  gap: 1.887cqw;
 }
 
 .card {
@@ -43,16 +44,17 @@
   right: 20%;
   margin: 0;
   color: white;
-  font-size: 10px;
+  font-size: 2.36cqw;
+  white-space: nowrap;
 }
 
 .moves strong {
   color: #ffcf45;
-  font-size: 18px;
+  font-size: 4.245cqw;
 }
 
 .moves span {
-  font-size: 18px;
+  font-size: 4.245cqw;
   font-weight: bold;
 }
 
@@ -67,7 +69,7 @@
 }
 
 .game-info p {
-  margin: 4px 0;
+  margin: 0.943cqw 0;
 }
 
 .progress {
@@ -75,9 +77,9 @@
   top: 23%;
   left: 23%;
   width: 57%;
-  height: 12px;
+  height: 2.83cqw;
   background-color: white;
-  border: 2px solid #b83b0c;
+  border: 0.472cqw solid #b83b0c;
   border-radius: 20px;
   overflow: hidden;
 }
@@ -90,28 +92,28 @@
 }
 
 .game-info .level {
-  margin: 0 0 8px;
-  font-size: 16px;
+  margin: 0 0 1.887cqw;
+  font-size: 3.774cqw;
 }
 
 .game-info .score {
   display: inline-block;
   margin: 0;
-  padding: 8px 16px;
+  padding: 1.887cqw 3.774cqw;
   background-color: #d9360b;
   color: white;
-  border: 2px solid #f6b844;
-  border-radius: 8px;
-  font-size: 18px;
+  border: 0.472cqw solid #f6b844;
+  border-radius: 1.887cqw;
+  font-size: 4.245cqw;
 }
 
 .restart-button {
   background-color: #d9360b;
   color: white;
-  border: 2px solid #f6b844;
-  border-radius: 8px;
-  padding: 10px 24px;
-  font-size: 16px;
+  border: 0.472cqw solid #f6b844;
+  border-radius: 1.887cqw;
+  padding: 2.36cqw 5.66cqw;
+  font-size: 3.774cqw;
   font-weight: bold;
   cursor: pointer;
 }
@@ -165,37 +167,39 @@
 
 .result-panel {
   width: 85%;
-  padding: 24px 16px;
-  border: 3px solid #f6b844;
-  border-radius: 16px;
+  padding: 5.66cqw 3.774cqw;
+  border: 0.708cqw solid #f6b844;
+  border-radius: 3.774cqw;
   background-color: #fff5df;
   color: #591b16;
   text-align: center;
+  font-size: 3.774cqw;
 }
 
 .result-panel h2 {
-  margin: 0 0 16px;
+  margin: 0 0 3.774cqw;
+  font-size: 5.66cqw;
 }
 
 .result-panel p {
-  margin: 8px 0;
+  margin: 1.887cqw 0;
 }
 
 .result-panel .restart-button {
-  margin-top: 16px;
+  margin-top: 3.774cqw;
 }
 
 .level-badge {
   position: absolute;
   top: 56%;
   left: 50%;
-  width: 64px;
-  height: 64px;
+  width: 15.094cqw;
+  height: 15.094cqw;
   display: grid;
   place-items: center;
   transform: translate(-50%, -50%) rotate(45deg);
   background-color: #d9360b;
-  border: 3px solid #f6b844;
+  border: 0.708cqw solid #f6b844;
   z-index: 5;
   pointer-events: none;
 }
@@ -203,7 +207,7 @@
 .level-badge span {
   transform: rotate(-45deg);
   color: white;
-  font-size: 32px;
+  font-size: 7.547cqw;
   font-weight: bold;
 }
 
